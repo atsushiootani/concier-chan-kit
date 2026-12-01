@@ -43,6 +43,62 @@
         "chat",
         "local"
       ]
+    },
+    {
+      "name": "draw-diagram",
+      "displayName": "draw-diagram",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/atsushiootani/draw-diagram.git"
+      },
+      "description": "Draws ER, class, use-case, domain-model, state and sequence diagrams under one set of rules with graphviz, as a clickable HTML page. Added, removed and changed elements are coloured the same way in every diagram.",
+      "homepage": "https://github.com/atsushiootani/draw-diagram",
+      "license": "MIT",
+      "category": "productivity",
+      "tags": [
+        "diagram",
+        "graphviz",
+        "er-diagram",
+        "domain-model",
+        "diff"
+      ]
+    },
+    {
+      "name": "api-map",
+      "displayName": "api-map",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/atsushiootani/api-map.git"
+      },
+      "description": "Draws every endpoint of an OpenAPI spec as one HTML map. Missing methods still take a dotted frame, so CRUD gaps read down the column; a diff mode shows what a PR changes.",
+      "homepage": "https://github.com/atsushiootani/api-map",
+      "license": "MIT",
+      "category": "productivity",
+      "tags": [
+        "openapi",
+        "api",
+        "visualization",
+        "diff",
+        "pull-request"
+      ]
+    },
+    {
+      "name": "doc-wayfinder",
+      "displayName": "doc-wayfinder",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/atsushiootani/doc-wayfinder.git"
+      },
+      "description": "Measures how efficiently Claude navigates your progressive-disclosure docs: probes a fresh claude -p session with test questions and reports the route, wasted reads and context size as HTML.",
+      "homepage": "https://github.com/atsushiootani/doc-wayfinder",
+      "license": "MIT",
+      "category": "productivity",
+      "tags": [
+        "documentation",
+        "claude-md",
+        "progressive-disclosure",
+        "evaluation"
+      ]
     }
   ]
 }

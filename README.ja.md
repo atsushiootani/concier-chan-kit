@@ -7,6 +7,8 @@ atsushiootani がつくった、エージェントと毎日一緒に働くため
 中身は [`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json) というカタログ 1 枚で、
 どのプラグインがあってどこから取ってくるかを Claude Code に教える。プラグイン本体はそれぞれ別のリポジトリにある。
 
+**カードで全部見る: <https://atsushiootani.github.io/ja/>**
+
 [English README](README.md)
 
 ## 入れかた
@@ -38,6 +40,9 @@ Claude Code 2.1.275 以降なら、セッションの中から 1 行で両方済
 |---|---|---|
 | [**Prompt Timeline**](https://github.com/atsushiootani/prompt-timeline) | 自分の Claude Code の 1 日を 1 枚のページにする。API 換算の金額、エージェントの稼働時間、時間帯ごとの形、セッションの順位、その日の瞬間。手元の transcript しか読まない。 | `/prompt-timeline:build` |
 | [**ubiqdoc**](https://github.com/atsushiootani/ubiqdoc) | ドキュメントを読みながら、語句をドラッグしたその場で AI に聞けるリーダー。答えはポップオーバー・子セクション・リンクとして文書に書き込まれ、前の返答を待たずに何個でも聞ける。Node 18 以上と、ログイン済みの `claude` CLI が要る。 | `/ubiqdoc:open <file.html>` |
+| [**draw-diagram**](https://github.com/atsushiootani/draw-diagram) | 設計を読み解くための図。ER・クラス・ユースケース・ドメインモデル・状態遷移・シーケンス図を共通のルールで描き、クリックできる HTML にする。差分はどの図でも同じ色で塗る。graphviz が要る。 | `/draw-diagram:draw-diagram` |
+| [**api-map**](https://github.com/atsushiootani/api-map) | OpenAPI の endpoint 全体を 1 枚の HTML の地図にする。無いメソッドも点線の枠で描くので、CRUD の抜けが縦に読める。差分モードで PR の変化も見せる。Python 3 と pyyaml が要る。 | `/api-map:api-map` |
+| [**doc-wayfinder**](https://github.com/atsushiootani/doc-wayfinder) | Claude がドキュメントをどう辿るかを測る。新しい `claude -p` セッションにテスト質問を投げ、読んだ経路・無駄読み・コンテキスト量を HTML にする。Node 18 以上と `claude` CLI が要る。 | `/doc-wayfinder:doc-wayfinder` |
 
 ## 更新
 
